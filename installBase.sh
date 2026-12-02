@@ -43,7 +43,7 @@ function CloneShellsRepository() {
     sudo chown $USER "$PARENT_DIR"
     git clone "$REPOSITORY_CLONE_URL" "$SHELLS_INSTALL_ROOT"
     sudo chown $USER "$SHELLS_INSTALL_ROOT" -R
-    git config --global --add -safe.directory "$SHELLS_INSTALL_ROOT"
+    git config --global --add safe.directory "$SHELLS_INSTALL_ROOT"
 }
 
 REPOSITORY_CLONE_URL="git@github.com:michaelhaycroft/mh.shells.git"
